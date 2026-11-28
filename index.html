@@ -1,14 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Language" content="en" />
+  <meta name="google" content="notranslate" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PatchFlow — Perimenopause &amp; HRT Patch Rotation Tracker (iOS &amp; Android)</title>
   <meta name="description" content="Never miss a 3.5-day estrogen patch change (Mon AM &amp; Thu PM). Smart 8-zone skin rotation map, 1-tap hot flash &amp; sleep trends, and irregular perimenopause calendar — 100% private on-device." />
   <link rel="icon" type="image/png" href="icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="lang.js" defer></script>
 </head>
-<body>
+<body class="notranslate" translate="no">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
@@ -16,10 +19,14 @@
         <span>PatchFlow</span>
       </a>
       <nav class="nav-links">
-        <a class="active" href="index.html">Overview</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms (EULA)</a>
+        <a class="active" href="index.html"><span data-lang="en">Overview</span><span data-lang="vi">Tổng quan</span></a>
+        <a href="support.html"><span data-lang="en">Support &amp; FAQ</span><span data-lang="vi">Hỗ trợ &amp; FAQ</span></a>
+        <a href="privacy.html"><span data-lang="en">Privacy Policy</span><span data-lang="vi">Chính sách bảo mật</span></a>
+        <a href="terms.html"><span data-lang="en">Terms (EULA)</span><span data-lang="vi">Điều khoản</span></a>
+        <div class="lang-switch" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="vi">VI</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -27,16 +34,31 @@
   <main class="container">
     <section class="hero">
       <div class="pill-row">
-        <span class="pill">100% Private On-Device</span>
-        <span class="pill mint">Zero Cloud • Zero Ads • Zero AI</span>
+        <span class="pill" data-lang="en">100% Private On-Device</span>
+        <span class="pill" data-lang="vi">Bảo Mật 100% Trên Thiết Bị</span>
+        <span class="pill mint" data-lang="en">Zero Cloud • Zero Ads • Zero AI</span>
+        <span class="pill mint" data-lang="vi">Không Đám Mây • Không Quảng Cáo • Không AI</span>
       </div>
-      <h1>Never Miss Your <span>3.5-Day Estrogen Patch</span> Change Again.</h1>
-      <p class="lead">
+
+      <h1 data-lang="en">Never Miss Your <span>3.5-Day Estrogen Patch</span> Change Again.</h1>
+      <h1 data-lang="vi">Không Bao Giờ Quên Lịch Thay <span>Miếng Dán Nội Tiết 3.5 Ngày</span>.</h1>
+
+      <p class="lead" data-lang="en">
         Purpose-built for Perimenopause &amp; Menopause HRT (ages 38–52). Fixed Monday AM &amp; Thursday PM anchors, 8-zone skin cooldown map, 1-tap hot flash correlation, and irregular cycle tracking without broken ovulation guesses.
       </p>
+      <p class="lead" data-lang="vi">
+        Thiết kế chuyên biệt cho phụ nữ Tiền mãn kinh &amp; Mãn kinh dùng miếng dán HRT (tuổi 38–52). Cố định lịch Sáng Thứ Hai &amp; Tối Thứ Năm, sơ đồ xoay vòng 8 vùng da, ghi nhanh cơn bốc hỏa 1 chạm và nhật ký kinh nguyệt thất thường.
+      </p>
+
       <div class="store-badges">
-        <a class="btn btn-primary" href="#features">Explore Native iOS &amp; Android Features</a>
-        <a class="btn btn-secondary" href="support.html">Clinician &amp; User Support</a>
+        <a class="btn btn-primary" href="#features">
+          <span data-lang="en">Explore Native iOS &amp; Android Features</span>
+          <span data-lang="vi">Khám Phá Tính Năng iOS &amp; Android</span>
+        </a>
+        <a class="btn btn-secondary" href="support.html">
+          <span data-lang="en">Clinician &amp; User Support</span>
+          <span data-lang="vi">Trung Tâm Hỗ Trợ</span>
+        </a>
       </div>
 
       <div class="gallery">
@@ -49,45 +71,59 @@
 
     <section id="features">
       <div class="section-title">
-        <h2>Crafted Specifically for Transdermal HRT</h2>
-        <p>Supports US (mg/day) and UK/AU (mcg/24h) schedules including Vivelle-Dot®, Dotti®, Climara®, Minivelle®, Evorel®, Estradot®, and Estraderm MX®.</p>
+        <h2 data-lang="en">Crafted Specifically for Transdermal HRT</h2>
+        <h2 data-lang="vi">Tối Ưu Chuyên Biệt Cho Miếng Dán Nội Tiết Qua Da</h2>
+        <p data-lang="en">Supports US (mg/day) and UK/AU (mcg/24h) schedules including Vivelle-Dot®, Dotti®, Climara®, Minivelle®, Evorel®, Estradot®, and Estraderm MX®.</p>
+        <p data-lang="vi">Hỗ trợ đầy đủ đơn vị Mỹ (mg/day) và Anh/Úc (mcg/24h) gồm Vivelle-Dot®, Dotti®, Climara®, Minivelle®, Evorel®, Estradot® và Estraderm MX®.</p>
       </div>
 
       <div class="bento-grid">
         <article class="bento-card">
           <div class="bento-icon">⏱</div>
-          <h3>Zero-Drift 3.5-Day Anchors</h3>
-          <p>Lock reminders to Monday AM &amp; Thursday PM (or Tue AM &amp; Fri PM, Weekly 7-Day, or Custom). Logging a morning patch two hours late never shifts your Thursday evening slot into the night.</p>
+          <h3 data-lang="en">Zero-Drift 3.5-Day Anchors</h3>
+          <h3 data-lang="vi">Lịch Neo 3.5 Ngày Không Trôi Giờ</h3>
+          <p data-lang="en">Lock reminders to Monday AM &amp; Thursday PM (or Tue AM &amp; Fri PM, Weekly 7-Day, or Custom). Logging a morning patch two hours late never shifts your Thursday evening slot into the night.</p>
+          <p data-lang="vi">Khoá lịch cố định Sáng Thứ Hai &amp; Tối Thứ Năm (hoặc Sáng T3 &amp; Tối T6, 7 ngày/tuần). Dán trễ buổi sáng 2 tiếng vẫn không làm lịch tối Thứ Năm bị trượt sang nửa đêm.</p>
         </article>
 
         <article class="bento-card">
           <div class="bento-icon">✨</div>
-          <h3>8-Zone Skin Cooldown Map</h3>
-          <p>Alternates Left ↔ Right across Lower Abdomen and Upper Buttock zones, enforcing 7-day skin rest windows and extending recovery automatically if mild adhesive redness occurs.</p>
+          <h3 data-lang="en">8-Zone Skin Cooldown Map</h3>
+          <h3 data-lang="vi">Bản Đồ Luân Phiên 8 Vùng Da</h3>
+          <p data-lang="en">Alternates Left ↔ Right across Lower Abdomen and Upper Buttock zones, enforcing 7-day skin rest windows and extending recovery automatically if mild adhesive redness occurs.</p>
+          <p data-lang="vi">Tự động đảo chiều Trái ↔ Phải vùng bụng dưới và mông trên, đảm bảo tối thiểu 7 ngày nghỉ cho da và tự cộng thêm ngày hồi phục nếu có kích ứng keo dán.</p>
         </article>
 
         <article class="bento-card">
           <div class="bento-icon">🔥</div>
-          <h3>End-of-Patch Wear-Off Detection</h3>
-          <p>Log hot flashes, night sweats, and triggers in one tap. PatchFlow highlights if vasomotor symptoms cluster in the final 24 hours before a scheduled patch change.</p>
+          <h3 data-lang="en">End-of-Patch Wear-Off Detection</h3>
+          <h3 data-lang="vi">Phát Hiện Tụt Estrogen Cuối Kỳ</h3>
+          <p data-lang="en">Log hot flashes, night sweats, and triggers in one tap. PatchFlow highlights if vasomotor symptoms cluster in the final 24 hours before a scheduled patch change.</p>
+          <p data-lang="vi">Ghi nhận cơn bốc hỏa, đổ mồ hôi đêm và tác nhân chỉ với 1 chạm. Phát hiện sớm nếu cơn bốc hỏa dồn vào 24 giờ cuối trước khi thay miếng dán.</p>
         </article>
 
         <article class="bento-card">
           <div class="bento-icon">📅</div>
-          <h3>Irregular Perimenopause Calendar</h3>
-          <p>Track spotting, light, medium, heavy, or flooding days alongside STRAW+10 cycle gap shifts and your 365-day countdown toward the 12-month menopause milestone.</p>
+          <h3 data-lang="en">Irregular Perimenopause Calendar</h3>
+          <h3 data-lang="vi">Lịch Chu Kỳ Tiền Mãn Kinh</h3>
+          <p data-lang="en">Track spotting, light, medium, heavy, or flooding days alongside STRAW+10 cycle gap shifts and your 365-day countdown toward the 12-month menopause milestone.</p>
+          <p data-lang="vi">Theo dõi ngày ra máu thất thường, phân giai đoạn STRAW+10 và đếm tiến độ 365 ngày hướng tới cột mốc mãn kinh chính thức mà không đoán sai ngày rụng trứng.</p>
         </article>
 
         <article class="bento-card">
           <div class="bento-icon">💊</div>
-          <h3>Progesterone &amp; Box Supply</h3>
-          <p>Optional Micronized Progesterone reminders (Continuous nightly or Cyclical Days 15–28) plus automatic patch box inventory run-out forecasts.</p>
+          <h3 data-lang="en">Progesterone &amp; Box Supply</h3>
+          <h3 data-lang="vi">Nhắc Progesterone &amp; Tồn Kho Hộp</h3>
+          <p data-lang="en">Optional Micronized Progesterone reminders (Continuous nightly or Cyclical Days 15–28) plus automatic patch box inventory run-out forecasts.</p>
+          <p data-lang="vi">Nhắc lịch uống Progesterone buổi tối (liên tục hàng đêm hoặc theo chu kỳ ngày 15–28) kèm dự báo ngày hết hộp miếng dán dự trữ.</p>
         </article>
 
         <article class="bento-card">
           <div class="bento-icon">🔒</div>
-          <h3>100% Local Hormone Vault</h3>
-          <p>Zero sign-ups and zero cloud servers. Protected on-device with optional 4-digit PIN lock, encrypted local backups, and 1-tap Clinician CSV / consultation brief export.</p>
+          <h3 data-lang="en">100% Local Hormone Vault</h3>
+          <h3 data-lang="vi">Két Dữ Liệu 100% Offline</h3>
+          <p data-lang="en">Zero sign-ups and zero cloud servers. Protected on-device with optional 4-digit PIN lock, encrypted local backups, and 1-tap Clinician CSV / consultation brief export.</p>
+          <p data-lang="vi">Không cần tài khoản, không máy chủ đám mây. Bảo vệ bằng khoá PIN 4 số, sao lưu JSON cục bộ và xuất báo cáo CSV cho bác sĩ trong 1 chạm.</p>
         </article>
       </div>
     </section>
