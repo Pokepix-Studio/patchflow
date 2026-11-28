@@ -128,8 +128,8 @@ a:hover {
   color: #ffffff;
 }
 
-[data-lang="vi"] {
-  display: none;
+html:not(.show-vi) [data-lang="vi"] {
+  display: none !important;
 }
 
 html.show-vi [data-lang="en"] {
