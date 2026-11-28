@@ -5,86 +5,196 @@
   <meta http-equiv="Content-Language" content="en" />
   <meta name="google" content="notranslate" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support &amp; FAQ — PatchFlow: HRT Patch Tracker</title>
+  <title>Support &amp; Documentation — PatchFlow</title>
+  <meta name="description" content="Official user documentation, troubleshooting guide, 3.5-day HRT patch scheduling FAQ, offline backup instructions, and billing support for PatchFlow." />
   <link rel="icon" type="image/png" href="icon.png" />
   <link rel="stylesheet" href="styles.css" />
-  <script src="lang.js" defer></script>
 </head>
 <body class="notranslate" translate="no">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="icon.png" alt="PatchFlow App Icon" />
+        <img src="icon.png" alt="PatchFlow Icon" />
         <span>PatchFlow</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html"><span data-lang="en">Overview</span><span data-lang="vi">Tổng quan</span></a>
-        <a class="active" href="support.html"><span data-lang="en">Support &amp; FAQ</span><span data-lang="vi">Hỗ trợ &amp; FAQ</span></a>
-        <a href="privacy.html"><span data-lang="en">Privacy Policy</span><span data-lang="vi">Chính sách bảo mật</span></a>
-        <a href="terms.html"><span data-lang="en">Terms (EULA)</span><span data-lang="vi">Điều khoản</span></a>
-        <div class="lang-switch" aria-label="Language selector">
-          <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-set-lang="vi">VI</button>
-        </div>
+        <a href="index.html">Overview</a>
+        <a class="active" href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <article class="doc-shell">
-      <span class="pill">Help Center &amp; App Support</span>
-      <h1>PatchFlow Support &amp; Frequently Asked Questions</h1>
-      <p>Need help with your 3.5-day patch rotation schedule, notifications, backups, or subscription? Find instant answers below or contact our team directly.</p>
+    <section class="support-hero">
+      <div class="pill-row">
+        <span class="pill">Support &amp; Documentation</span>
+        <span class="pill emerald">Response Within 24h</span>
+      </div>
+      <h1>How Can We Help With Your HRT Routine?</h1>
+      <p>
+        Find step-by-step setup guides, 3.5-day anchor scheduling rules, early fall-off recovery workflows, offline device transfer steps, and subscription management below.
+      </p>
+    </section>
 
-      <div class="callout">
-        <strong>Direct Customer Support:</strong> Email us anytime at <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a>. We typically respond within 24 hours on business days.
+    <section class="support-channels">
+      <div class="channel-card">
+        <div>
+          <span class="card-tag">Direct Support</span>
+          <h3>Email Engineering &amp; Support</h3>
+          <p>Questions about a patch schedule, clinician CSV export, or feature request? Reach our team directly.</p>
+        </div>
+        <div>
+          <a class="btn primary" href="mailto:phamngoch474@gmail.com?subject=PatchFlow%20Support%20Request">Email phamngoch474@gmail.com</a>
+        </div>
       </div>
 
-      <h2>Frequently Asked Questions</h2>
-
-      <div class="faq-item">
-        <h3>1. How does the Fixed 3.5-Day (Monday AM &amp; Thursday PM) schedule avoid clock drift?</h3>
-        <p>Many generic reminder apps simply add 84 hours from the exact minute you tap "Done" — so if you apply Monday's patch two hours late at 10:30 AM, Thursday's evening reminder shifts to 10:30 PM, and soon drifts past midnight. In <strong>Fixed 3.5-Day Anchor</strong> mode, PatchFlow locks your upcoming target directly to your chosen weekday Morning &amp; Evening pair (e.g., Mon 08:00 &amp; Thu 20:00) so your routine stays rock-solid week after week.</p>
+      <div class="channel-card">
+        <div>
+          <span class="card-tag">Offline Migration</span>
+          <h3>Switching to a New Phone</h3>
+          <p>Because PatchFlow stores zero data in the cloud, use 1-tap JSON Export &amp; Import when upgrading your iPhone or Android.</p>
+        </div>
+        <div>
+          <a class="btn" href="#privacy-backup">View Backup Guide</a>
+        </div>
       </div>
 
-      <div class="faq-item">
-        <h3>2. My patch peeled off early in the shower or gym — should I change my weekly anchor days?</h3>
-        <p>Tap <strong>Fell Off Early</strong> on the Today screen. Most prescribers and package inserts recommend applying a fresh patch to a clean, dry, rested skin site and still keeping your normal twice-weekly schedule day (select <em>"Keep Fixed Schedule Anchor"</em>), or you can toggle to reset a full interval according to your doctor's instructions.</p>
+      <div class="channel-card">
+        <div>
+          <span class="card-tag">StoreKit &amp; Play Billing</span>
+          <h3>Subscriptions &amp; Trial Help</h3>
+          <p>Restore PatchFlow Pro on a new device or manage your 7-day free trial via Apple ID or Google Play settings.</p>
+        </div>
+        <div>
+          <a class="btn" href="#billing-faq">Manage Subscription</a>
+        </div>
       </div>
+    </section>
 
-      <div class="faq-item">
-        <h3>3. How do I switch between US (mg/day) and UK/Australia (mcg/24h) patch units?</h3>
-        <p>Open the <strong>Insights</strong> tab → scroll to <strong>Schedule &amp; Medication Settings</strong> → select your regional preset (e.g., <em>Vivelle-Dot 0.05 mg/day</em> or <em>Evorel / Estradot 50 mcg/24h</em>). Note that <code>0.05 mg/day</code> is equivalent to <code>50 mcg/24h</code>.</p>
+    <h2 class="section-title" style="font-size: 1.35rem; margin: 10px 0 12px;">60-Second Quick Start</h2>
+    <div class="step-list">
+      <div class="step-box">
+        <div class="step-num">1</div>
+        <h4>Pick Your Anchor Pair</h4>
+        <p>Select <strong>Mon AM &amp; Thu PM</strong> (or Tue/Fri, Wed/Sat, or Weekly 7-Day) and set your preferred morning and evening reminder hours.</p>
       </div>
+      <div class="step-box">
+        <div class="step-num">2</div>
+        <h4>Choose Regional Strength</h4>
+        <p>Select US (<code>mg/day</code>) or UK/AU (<code>mcg/24h</code>) presets, plus optional nightly or cyclical (Days 15–28) Micronized Progesterone.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">3</div>
+        <h4>Rotate &amp; Log in 1 Tap</h4>
+        <p>Apply to the highlighted <strong>#1 Recommended Zone</strong> on the Body Map and log any hot flashes, night sweats, or irregular spotting.</p>
+      </div>
+    </div>
 
-      <div class="faq-item">
-        <h3>4. How do I transfer my history to a new iPhone or Android phone?</h3>
-        <p>Because PatchFlow never uploads your health data to cloud servers, moving to a new phone uses an offline JSON file:</p>
+    <div class="card" style="margin-bottom: 36px;">
+      <span class="card-tag">Quick Troubleshooting Matrix</span>
+      <h3>Common Real-World Scenarios</h3>
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Recommended Action in PatchFlow</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Applied morning patch 2–3 hours late</strong></td>
+            <td>Tap <strong>Rotate Patch</strong> normally. Fixed 3.5-Day Anchor mode keeps your next evening reminder locked to your true 20:00 slot (zero drift).</td>
+          </tr>
+          <tr>
+            <td><strong>Patch peeled off early in shower / workout</strong></td>
+            <td>Tap <strong>Fell Off Early</strong> on Today → apply a new patch to a rested zone → keep <em>"Keep Fixed Schedule Anchor"</em> enabled (unless your prescriber advises resetting).</td>
+          </tr>
+          <tr>
+            <td><strong>Mild adhesive redness on removal</strong></td>
+            <td>Select <strong>Mild Redness</strong> or <strong>Irritated</strong> when rotating. PatchFlow automatically extends that zone's cooldown bar beyond 7 days so skin heals fully.</td>
+          </tr>
+          <tr>
+            <td><strong>Reminders not ringing on phone</strong></td>
+            <td>Verify <em>Insights → Reminders</em> is ON, and enable OS permissions under <em>iOS Settings → Notifications → PatchFlow</em> (or <em>Android Settings → Apps → PatchFlow → Notifications</em>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="faq-group-title">1. Scheduling, Dose Units &amp; Skin Rotation</div>
+
+    <details class="faq" open>
+      <summary>How does Fixed 3.5-Day (Monday AM &amp; Thursday PM) scheduling prevent clock drift?</summary>
+      <div class="faq-body">
+        <p>Generic pill reminder apps simply add <code>84 hours</code> from the exact minute you mark a dose complete. If you apply Monday's patch late at 10:45 AM, Thursday's reminder shifts to 10:45 PM, and within two weeks drifts into the middle of the night.</p>
+        <p>In <strong>Fixed 3.5-Day Anchor</strong> mode, PatchFlow computes your next change strictly from your chosen weekday Morning &amp; Evening pair (for example, Monday 08:00 and Thursday 20:00). If you prefer strict rolling hour math instead, you can switch to <em>Exact 84-Hour Rolling</em> anytime in <strong>Insights → Schedule Settings</strong>.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>Why does the Body Map exclude upper abdomen, waistline, and breasts?</summary>
+      <div class="faq-body">
+        <p>Per U.S. FDA and UK NHS transdermal estradiol prescribing instructions, estrogen patches must <strong>never</strong> be applied to or near the breasts, and should avoid the waistline where tight clothing rubs patches loose. PatchFlow maps 8 safe lower-abdomen and upper-outer-buttock zones, alternating Left ↔ Right and tracking a minimum 7-day rest window per site.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>How do US (mg/day) and UK/Australia (mcg/24h) patch strengths compare?</summary>
+      <div class="faq-body">
+        <p>US manufacturers label transdermal estradiol in milligrams per day (e.g., <code>0.05 mg/day</code> Vivelle-Dot® or Dotti®), while UK, Australian, and European brands label micrograms per 24 hours (e.g., <code>50 mcg/24h</code> Evorel® or Estradot®). Multiply <code>mg/day × 1000</code> to convert: <code>0.025 mg = 25 mcg</code>, <code>0.05 mg = 50 mcg</code>, <code>0.075 mg = 75 mcg</code>, and <code>0.1 mg = 100 mcg</code>.</p>
+      </div>
+    </details>
+
+    <div class="faq-group-title">2. Perimenopause Cycles, Hot Flashes &amp; Doctor Reports</div>
+
+    <details class="faq">
+      <summary>How does End-of-Patch Wear-Off ("Estrogen Dip") detection work?</summary>
+      <div class="faq-body">
+        <p>Some women absorb transdermal estradiol faster and experience returning hot flashes, 3 AM waking, or night sweats during the final 12–24 hours of a 3.5-day patch. Whenever you tap <strong>+1 Log Hot Flash</strong>, PatchFlow checks the timestamp against your active patch's scheduled change window and calculates the exact percentage of vasomotor episodes clustering in the final 24 hours—giving your clinician objective data if a dose or regimen adjustment is needed.</p>
+      </div>
+    </details>
+
+    <details class="faq">
+      <summary>How do I export a report for my OB/GYN or Menopause Specialist?</summary>
+      <div class="faq-body">
+        <p>Open the <strong>Insights</strong> tab and tap <strong>Doctor Summary</strong> to view a concise 30-second consultation brief (current regimen, on-time adherence %, Left/Right skin balance, hot flash wear-off ratio, and recent cycle gaps), or tap <strong>Share CSV Report</strong> to export a spreadsheet via AirDrop, Mail, or Files.</p>
+      </div>
+    </details>
+
+    <div id="privacy-backup" class="faq-group-title">3. Offline Backups, Privacy &amp; Subscriptions</div>
+
+    <details class="faq">
+      <summary>How do I back up my logs or move to a new iPhone / Android device?</summary>
+      <div class="faq-body">
+        <p>Because PatchFlow operates zero cloud servers, your health history never leaves your phone automatically. Before switching devices:</p>
         <ol>
-          <li>On your old phone, go to <strong>Insights → On-Device Backup &amp; Export → Export JSON Backup</strong> and save/AirDrop the <code>.json</code> file.</li>
-          <li>On your new phone, install PatchFlow, go to <strong>Insights → Import JSON Backup</strong>, and select that file.</li>
+          <li>On your current phone, go to <strong>Insights → On-Device Backup &amp; Export → Export JSON Backup</strong> and save the file to iCloud Drive, Google Drive, or AirDrop.</li>
+          <li>On your new phone, install PatchFlow, open <strong>Insights → Import JSON Backup</strong>, and select your saved <code>.json</code> file.</li>
         </ol>
       </div>
+    </details>
 
-      <div class="faq-item">
-        <h3>5. How do I restore, manage, or cancel my PatchFlow Pro subscription?</h3>
+    <details id="billing-faq" class="faq">
+      <summary>How do I restore, manage, or cancel my PatchFlow Pro subscription?</summary>
+      <div class="faq-body">
         <ul>
-          <li><strong>Restore Purchases:</strong> Open PatchFlow → <strong>Insights</strong> → tap <strong>Start 7-Day Free Trial / Upgrade</strong> → tap <strong>Restore Purchases</strong>.</li>
-          <li><strong>Cancel on iPhone/iPad:</strong> Open iOS <strong>Settings</strong> → tap your <strong>Apple ID name</strong> → <strong>Subscriptions</strong> → <strong>PatchFlow</strong> → <strong>Cancel Subscription</strong>.</li>
-          <li><strong>Cancel on Android:</strong> Open <strong>Google Play Store</strong> → tap your profile icon → <strong>Payments &amp; subscriptions</strong> → <strong>Subscriptions</strong> → <strong>PatchFlow</strong> → <strong>Cancel subscription</strong>.</li>
+          <li><strong>Restore Purchases:</strong> Open PatchFlow → <strong>Insights</strong> → tap <strong>Upgrade / Start Free Trial</strong> → tap <strong>Restore Purchases</strong> using the same Apple ID or Google Play account.</li>
+          <li><strong>Manage or Cancel on iOS:</strong> Open iPhone <strong>Settings</strong> → tap your <strong>Apple ID name</strong> → <strong>Subscriptions</strong> → <strong>PatchFlow</strong> → <strong>Cancel Subscription</strong>.</li>
+          <li><strong>Manage or Cancel on Android:</strong> Open <strong>Google Play Store</strong> → tap your profile icon → <strong>Payments &amp; subscriptions</strong> → <strong>Subscriptions</strong> → <strong>PatchFlow</strong> → <strong>Cancel subscription</strong>.</li>
         </ul>
       </div>
+    </details>
 
-      <div class="faq-item">
-        <h3>6. I'm not receiving patch change notifications — how do I fix this?</h3>
-        <p>Ensure notifications are enabled both inside PatchFlow (<em>Insights → Reminders</em>) and in your phone's OS settings (<em>iOS Settings → Notifications → PatchFlow → Allow Notifications</em>, or <em>Android Settings → Apps → PatchFlow → Notifications &amp; Alarms</em>).</p>
-      </div>
-    </article>
+    <div class="callout" style="margin-top: 32px;">
+      <strong>Technical Specifications:</strong> Native iOS (Swift 6 / SwiftUI, iOS 17.0+, <code>NSFileProtectionComplete</code>) &amp; Native Android (Kotlin / Jetpack Compose, Android 8.0+ API 26+, <code>allowBackup="false"</code>) • Application ID: <code>com.hrttracker.patchflow</code> • Support Contact: <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>© 2026 PatchFlow. 100% On-Device Perimenopause &amp; HRT Tracker.</div>
+      <div>© 2026 PatchFlow. 100% On-Device Perimenopause &amp; HRT Patch Tracker.</div>
       <div class="footer-links">
         <a href="support.html">Support &amp; FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
