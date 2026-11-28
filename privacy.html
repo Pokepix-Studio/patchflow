@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PatchFlow: HRT Patch Tracker</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="PatchFlow App Icon" />
+        <span>PatchFlow</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill mint">No Data Collected • No Data Shared</span>
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> November 28, 2026 &nbsp;•&nbsp; <strong>Applies to:</strong> PatchFlow for iOS &amp; Android (<code>com.hrttracker.patchflow</code>)</p>
+
+      <div class="callout">
+        <strong>Privacy Summary in Plain English:</strong> PatchFlow operates <strong>zero cloud servers, zero user accounts, zero analytics trackers, and zero advertising SDKs</strong>. Every hormone patch record, skin site log, hot flash entry, sleep rating, and cycle note stays 100% on your personal phone. We cannot view, sell, share, or access your health data because we never receive it.
+      </div>
+
+      <h2>1. Zero Personal &amp; Health Data Collection</h2>
+      <p>PatchFlow is architected as a strict <strong>local-first, offline-by-default</strong> application:</p>
+      <ul>
+        <li><strong>No Registration:</strong> You never provide your name, email address, phone number, date of birth, or location to use PatchFlow.</li>
+        <li><strong>On-Device Encryption (iOS):</strong> All local records are stored inside the application sandbox protected by Apple's hardware-backed <code>NSFileProtectionComplete</code> encryption whenever your iPhone is locked.</li>
+        <li><strong>Cloud Auto-Backup Disabled (Android):</strong> On Android, <code>android:allowBackup="false"</code> is enforced in the application manifest so sensitive hormone and menstrual logs are not silently uploaded to remote cloud drive backups without your explicit action.</li>
+        <li><strong>Optional App PIN Lock:</strong> You can enable a local 4-digit Privacy PIN inside the App's Settings screen. Your PIN is stored solely on your device.</li>
+      </ul>
+
+      <h2>2. User-Initiated Exports &amp; Backups</h2>
+      <p>When you tap <strong>Export JSON Backup</strong> or <strong>Export Clinician CSV / Consultation Summary</strong>, the file is generated locally in memory/temporary app storage on your phone and passed directly to your operating system's native Share Sheet or Document Picker (iOS Files / Android Storage Access Framework). PatchFlow never transmits copies of exported files to any external server.</p>
+
+      <h2>3. Device Permissions</h2>
+      <ul>
+        <li><strong>Local Notifications (Optional):</strong> Used solely to schedule on-device alarms on your phone when a transdermal patch is due for rotation or when an evening Progesterone reminder is scheduled. Notification scheduling happens locally via iOS <code>UNUserNotificationCenter</code> and Android <code>AlarmManager</code> — no push notification tokens are sent to external servers.</li>
+      </ul>
+
+      <h2>4. In-App Subscriptions &amp; Billing</h2>
+      <p>Optional <strong>PatchFlow Pro</strong> subscriptions are processed directly and exclusively by <strong>Apple Inc.</strong> (via StoreKit 2 / App Store) on iOS and <strong>Google LLC</strong> (via Google Play Billing) on Android. PatchFlow never receives, processes, or stores your credit card number, billing address, Apple ID, or Google account credentials.</p>
+
+      <h2>5. Your Rights (GDPR, UK-GDPR, CCPA &amp; Australian Privacy Act)</h2>
+      <p>Because all data resides exclusively on your physical device under your sole control, you can exercise complete access, portability, and permanent erasure rights instantaneously at any time:</p>
+      <ul>
+        <li><strong>Access &amp; Portability:</strong> Export 100% of your structured data in open JSON or CSV format from <em>Insights → On-Device Backup &amp; Export</em>.</li>
+        <li><strong>Complete Erasure:</strong> Tap <em>Insights → Erase All Local Data</em> inside the App, or uninstall PatchFlow from your device, to immediately and permanently destroy all local records.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>PatchFlow is designed for adult users managing prescribed hormone therapy and perimenopause/menopause wellness and does not knowingly collect information from anyone of any age.</p>
+
+      <h2>7. Contact Information</h2>
+      <p>If you have questions regarding this Privacy Policy or data protection inquiries, please contact us via our <a href="support.html">Support Page</a> or email: <strong>phamngoch474@gmail.com</strong>.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 PatchFlow. 100% On-Device Perimenopause &amp; HRT Tracker.</div>
+      <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
